@@ -50,7 +50,7 @@
  topic.addEventListener("change",()=>{
    if(page!=="index"){
      if(topic.value==="all"){location.href=target(ROOT);return;}
-     const active=["colds-flu","cancer","fasting","seed-oils","blood-sugar"];
+     const active=["colds-flu","cancer","fasting","seed-oils","blood-sugar","circadian","inflammation","gut","detox","cholesterol","vaccines","supplements"];
      if(active.includes(topic.value)){location.href=target(ROOT+topic.value+"/");return;}
      const u=new URL(target(ROOT));u.searchParams.set("topic",topic.value);location.href=u.href;return;
    }
@@ -76,7 +76,7 @@
  en:{natural:"Natural Health",topics:"All topics",brand:"Weekly Schedule · Stand-Up First · 32 Principles",title:"Natural Health Reference"},
  pt:{natural:"Saúde Natural",topics:"Todos os tópicos",brand:"Cronograma Semanal · Em Pé Primeiro · 32 Princípios",title:"Referência de Saúde Natural"}
  };
- const topPT={"colds-flu":"Resfriados e gripe","cancer":"Câncer","fasting":"Jejum","seed-oils":"Óleos de sementes","blood-sugar":"Glicemia"};
+ const topPT={"colds-flu":"Resfriados e gripe","cancer":"Câncer","fasting":"Jejum","seed-oils":"Óleos de sementes","blood-sugar":"Glicemia","circadian":"Saúde circadiana","inflammation":"Inflamação","gut":"Saúde intestinal","detox":"Desintoxicação","cholesterol":"Colesterol e coração","vaccines":"Vacinas","supplements":"Suplementos"};
  function language(l,save){
    l=l==="pt"?"pt":"en";
    document.documentElement.lang=l==="pt"?"pt-BR":"en";
